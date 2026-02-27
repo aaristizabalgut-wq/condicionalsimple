@@ -1,0 +1,14 @@
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\obj\Debug\net10.0\condicionalsimple.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\obj\Debug\net10.0\condicionalsimple.AssemblyInfoInputs.cache
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\obj\Debug\net10.0\condicionalsimple.AssemblyInfo.cs
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\obj\Debug\net10.0\condicionalsimple.csproj.CoreCompileInputs.cache
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\bin\Debug\net10.0\condicionalsimple.exe
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\bin\Debug\net10.0\condicionalsimple.deps.json
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\bin\Debug\net10.0\condicionalsimple.runtimeconfig.json
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\bin\Debug\net10.0\condicionalsimple.dll
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\bin\Debug\net10.0\condicionalsimple.pdb
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\obj\Debug\net10.0\condicionalsimple.dll
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\obj\Debug\net10.0\refint\condicionalsimple.dll
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\obj\Debug\net10.0\condicionalsimple.pdb
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\obj\Debug\net10.0\condicionalsimple.genruntimeconfig.cache
+C:\Users\auxiliarti\source\repos\condicionalsimple\condicionalsimple\obj\Debug\net10.0\ref\condicionalsimple.dll
